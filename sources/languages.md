@@ -11,3 +11,5 @@
    - [Jupyter user guide: Text editor](https://jupyterlab.readthedocs.io/en/stable/user/file_editor.html)
    - [Jupyter user guide: Notebook](https://jupyterlab.readthedocs.io/en/stable/user/notebook.html)
    - [Jupyter user guide: Code consoles](https://jupyterlab.readthedocs.io/en/stable/user/code_console.html)
+
+   - [Bird, S., E. Klein and E. Loper Natural language processing with Python: analyzing text with the natural language toolkit](https://www.nltk.org/book/)
