@@ -74,9 +74,6 @@ here are the best picks to get you going in the industry big thanks to "The Math
 - [Sequences & Series](https://www.youtube.com/watch?v=YWxXXggo_oM)
 - [Proof by Induction](https://www.youtube.com/watch?v=h6yfpOfzB-g)
 
-**[Did You Know? (Shorts Playlist)](https://www.youtube.com/playlist?list=PLgbvDWGZR91fE9adLD1lc6mqOAOzvCisq)**
-- [World's First Webcam was in 1993](https://www.youtube.com/shorts/By5Fi5KE75o)
-- [Google's First Storage was made out of Lego](https://www.youtube.com/shorts/94FSFZga0FE)
 
 ## Useful Material
    - [Linear Regression Code](https://github.com/MarawanYakout/Zettlekasten/blob/main/code/machine_learning/Linear_Regression.ipynb)
