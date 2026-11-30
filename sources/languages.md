@@ -1,5 +1,10 @@
 # Languages
 
+> **How to use this page:** Click the first link under each language (for example **C Language (Zero to Hero)** below) to open the training and code material made for self-learning.
+> Every lesson is a numbered file (`01_...`, `02_...`) that runs on its own and is full of comments explaining *why*, not just *what*. Open them in order, run them, then replicate them by typing them out yourself (no copy-paste!), break things on purpose, and try to understand every line before moving on. Each folder has a `README.md` with how to compile/run and a `Cheat-Sheet.md` for quick lookup.
+>
+> **Note:** Every language here goes from *Zero to Hero*... except Assembly. In Assembly there are no heroes, only survivors (and a lot of `mov`).
+
 ## Assembly
    - [Assembly Language](https://github.com/MarawanYakout/Zettlekasten/tree/main/code/languages/Assembly/x86_64_linux)
    - [Exta Nasm Examples](https://github.com/funnydman/nasm-assembly-examples/tree/master)
