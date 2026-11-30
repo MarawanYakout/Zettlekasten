@@ -65,9 +65,21 @@ here are the best picks to get you going in the industry big thanks to "The Math
 
 # Videos 
 ### [Centrified - Personal Youtube Channel](https://www.youtube.com/@centrified) 
+
+**Programming**
 - [Full Python Course with Practice](https://www.youtube.com/watch?v=t-Es7fbNYcg&t=17s)
+
+**[Computational Math (Playlist)](https://www.youtube.com/playlist?list=PLcp8oFd3pI00)**
+- [Number Bases](https://www.youtube.com/watch?v=Rxb6Tl28ER0)
+- [Sequences & Series](https://www.youtube.com/watch?v=YWxXXggo_oM)
+- [Proof by Induction](https://www.youtube.com/watch?v=h6yfpOfzB-g)
+
+**[Did You Know? (Shorts Playlist)](https://www.youtube.com/playlist?list=PLgbvDWGZR91fE9adLD1lc6mqOAOzvCisq)**
+- [World's First Webcam was in 1993](https://www.youtube.com/shorts/By5Fi5KE75o)
+- [Google's First Storage was made out of Lego](https://www.youtube.com/shorts/94FSFZga0FE)
 
 ## Useful Material
    - [Linear Regression Code](https://github.com/MarawanYakout/Zettlekasten/blob/main/code/machine_learning/Linear_Regression.ipynb)
+   - [Netflix Movie Recommender System (Kaggle Dataset)](https://github.com/MarawanYakout/Zettlekasten/blob/main/code/machine_learning/recommender_systems/Recommender_Netflix.ipynb)
 # Game Dev
 - [Game 2D Sprites](https://www.spriters-resource.com/)

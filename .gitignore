@@ -1,2 +1,4 @@
 .DS_Store
 books/
+.ignored/
+code/graphics_programming/
